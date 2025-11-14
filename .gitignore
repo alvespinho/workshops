@@ -1,0 +1,15 @@
+# Ambiente virtual
+ds_env/
+env/
+.venv/
+
+# Cache Python
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos grandes
+*.zip
+*.csv
+*.xlsx

@@ -1,0 +1,32 @@
+Fornecedor,Descrição,Valor,Data de Vencimento,Status
+TechPlus,Compra de toner para impressora,150.0,2025-04-12,Pendente
+Gráfica Alfa,Impressão de panfletos,80.0,2025-04-22,Pago
+SuperOffice,Compra de cadeiras,1200.0,2025-04-25,Pendente
+Café Central,Serviço de coffee break,180.0,2025-04-08,Pago
+Limpeza Max,Material de limpeza,95.0,2025-04-14,Pendente
+HidroLux,Serviço de encanamento,220.0,2025-04-19,Pendente
+EletriFix,Serviço de manutenção elétrica,340.0,2025-04-16,Pago
+MegaPrint,Plotagem de banners,130.0,2025-04-30,Pendente
+Papelaria Silva,Compra de envelopes,40.0,2025-04-09,Pendente
+SoftCorp,Assinatura de software,70.0,2025-04-28,Pago
+HostWeb,Serviço de hospedagem,50.0,2025-04-13,Pendente
+TelComPlus,Serviço de telefonia,90.0,2025-04-21,Pendente
+OfficeStore,Compra de mesas,850.0,2025-04-17,Pago
+AquaBlue,Entrega de água mineral,45.0,2025-04-11,Pendente
+Floricultura BelaFlor,Arranjo de flores,60.0,2025-04-26,Pago
+Moveis Rocha,Reparo de mobília,200.0,2025-04-27,Pago
+TransLog,Serviço de entrega,30.0,2025-04-06,Pendente
+NetPro,Serviço de VPN,55.0,2025-04-24,Pendente
+SecureIT,Serviço de segurança digital,150.0,2025-04-29,Pago
+Refriglar,Manutenção de ar-condicionado,300.0,2025-04-23,Pendente
+AutoFix,Serviço de transporte local,75.0,2025-04-07,Pago
+TechHouse,Compra de roteador,180.0,2025-04-20,Pendente
+GardenArt,Paisagismo e plantas,250.0,2025-04-18,Pendente
+Soluciones MX,Consultoria administrativa,400.0,2025-04-10,Pago
+DigitalVision,Produção de vídeo institucional,900.0,2025-04-30,Pendente
+EcoOffice,Material sustentável,60.0,2025-04-12,Pendente
+MaxInfo,Compra de HD externo,240.0,2025-04-19,Pago
+PrintFast,Impressão de etiquetas,35.0,2025-04-11,Pendente
+AçoForte,Reparo estrutural,650.0,2025-04-22,Pendente
+Comunicart,Serviço de marketing,500.0,2025-04-17,Pendente
+
